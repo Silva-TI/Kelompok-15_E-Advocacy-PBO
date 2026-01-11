@@ -1,0 +1,14 @@
+Controller\AspirasiController.class
+Controller\LoginServlet.class
+Controller\HapusAspirasiServlet.class
+Controller\UpdateAspirasiServlet.class
+Controller\RegisterServlet.class
+dao\AspirasiDao$User.class
+Controller\SimpanAspirasi.class
+util\KonekDB.class
+model\Aspirasi.class
+dao\AspirasiDao.class
+dao\UserDAO.class
+Controller\LogoutServlet.class
+Controller\JawabanAspirasiServlet.class
+model\User.class

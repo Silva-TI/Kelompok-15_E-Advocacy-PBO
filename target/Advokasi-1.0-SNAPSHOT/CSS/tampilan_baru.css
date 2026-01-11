@@ -1,0 +1,37 @@
+/* PAKSA BACKGROUND JADI TERANG */
+body {
+    background-color: #f0f2f5 !important; /* Warna abu-abu muda */
+    background-image: radial-gradient(#bdc3c7 1px, transparent 1px); /* Pola titik halus */
+    background-size: 20px 20px;
+    color: #333 !important; /* Tulisan jadi hitam */
+    font-family: sans-serif;
+}
+
+/* BUAT KOTAK FORMULIR PUTIH (Mirip Login SISKA) */
+.container {
+    background-color: #ffffff !important; /* Kotak jadi putih */
+    max-width: 850px; /* Lebar kotak dibatasi */
+    margin-top: 50px; 
+    padding: 40px;
+    border-radius: 10px; /* Sudut tumpul */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1); /* Efek bayangan */
+    border: 1px solid #ddd;
+}
+
+/* UBAH WARNA INPUTAN FORM */
+input, select, textarea, .form-control, .form-select {
+    background-color: #ffffff !important; /* Kolom isi jadi putih */
+    color: #333333 !important; /* Tulisan ketikan jadi hitam */
+    border: 1px solid #ccc !important;
+}
+
+/* UBAH JUDUL BIAR GAK PUTIH LAGI */
+h1, h2, h3, h4, label {
+    color: #2c3e50 !important; /* Warna biru tua gelap */
+}
+
+/* UBAH TOMBOL BIRU */
+.btn-primary {
+    background-color: #0056b3 !important;
+    border: none;
+}
